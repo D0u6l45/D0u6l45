@@ -1,16 +1,51 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**D0u6l45/D0u6l45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&text=Douglas%20Developer&fontSize=50&fontAlignY=35&animation=fadeIn"/>
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=👋+Bem-vindo+ao+meu+GitHub!;💻+Full+Stack+Developer;🎓+Bacharel+em+Ciência+da+Computação;🌐+Web+Developer;🚀+Criando+Produtos+Digitais;🤖+Entusiasta+de+IA" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## 🚀 Sobre Mim
+
+```yaml
+Nome: Douglas
+Formação: Bacharel em Ciência da Computação
+Atuação: Full Stack Developer
+Especialidade: Landing Pages e Aplicações Web
+Interesses: IA, SaaS, Automações e Produtos Digitais
+```
+
+---
+
+## ⚡ Stack Principal
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,nodejs,python,postgresql,mysql,git,github,vscode" />
+
+</div>
+
+---
+
+
+
+## 🐍 Snake Animation
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
+
+</div>
+
+
+<div align="center">
+
+### 🚀 "Transformando ideias em soluções digitais."
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120"/>
+

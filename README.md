@@ -1,36 +1,46 @@
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&text=Douglas%20Developer&fontSize=50&fontAlignY=35&animation=fadeIn"/>
+# Douglas Alves
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=👋+Bem-vindo+ao+meu+GitHub!;💻+Full+Stack+Developer;🎓+Bacharel+em+Ciência+da+Computação;🌐+Web+Developer;🚀+Criando+Produtos+Digitais;🤖+Entusiasta+de+IA" />
+### Full Stack Developer • Web Developer • Computer Science Graduate
+
+<p>
+Building scalable web applications, high-performance landing pages and AI-powered solutions.
+</p>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional-blue?style=flat-square\&logo=linkedin)](https://linkedin.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-black?style=flat-square\&logo=google-chrome)](#)
+[![Email](https://img.shields.io/badge/Contact-Email-red?style=flat-square\&logo=gmail)](#)
 
 </div>
 
 ---
 
-## 🚀 Sobre Mim
+## About Me
 
-```yaml
-Nome: Douglas
-Formação: Bacharel em Ciência da Computação
-Atuação: Full Stack Developer
-Especialidade: Landing Pages e Aplicações Web
-Interesses: IA, SaaS, Automações e Produtos Digitais
-```
+Computer Science graduate with a strong passion for software development, web technologies and artificial intelligence.
 
----
+I specialize in designing and developing modern web applications, high-converting landing pages and scalable digital products focused on performance, user experience and business growth.
 
-## ⚡ Stack Principal
+### Current Focus
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,nodejs,python,postgresql,mysql,git,github,vscode" />
-
-</div>
+* Full Stack Development
+* Modern Web Applications
+* SaaS Products
+* Artificial Intelligence
+* Landing Pages & Conversion Optimization
+* Automation Solutions
 
 ---
 
+## Tech Stack
 
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,postgresql,mysql,git,github" />
+</p>
+
+---
 
 ## 🐍 Snake Animation
 
@@ -40,12 +50,27 @@ Interesses: IA, SaaS, Automações e Produtos Digitais
 
 </div>
 
+---
+
+## Professional Values
+
+✔ Clean Architecture
+
+✔ Scalable Systems
+
+✔ Performance Optimization
+
+✔ User-Centered Design
+
+✔ Continuous Learning
+
+✔ Business-Oriented Solutions
+
+---
 
 <div align="center">
 
-### 🚀 "Transformando ideias em soluções digitais."
+"Technology is best when it empowers people and businesses."
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120"/>
 
